@@ -1,3 +1,14 @@
+# tiny-protocol
+
+Tiny 的多协议网络服务框架，基于 [spring-boot-protocol](https://github.com/wangzihaogithub/spring-boot-protocol/tree/d44d07281d0477e835a35cecd0c9f8f5d8dcc263) 的 `springboot3/v3.3.35` 分支开发。
+
+- 主开发分支为 `tiny-main`，开发坐标为 `com.tiny:tiny-protocol:2.3.35-SNAPSHOT`，尚未发布。
+- 当前保留上游多协议实现和 Spring Boot 3 适配。首阶段目标是完善 Servlet 容器并适配 Spring Boot 4。
+
+以下保留上游文档，依赖坐标、版本及示例对应上游项目。
+
+---
+
 # Spring-boot-protocol (用Netty实现)
 
 ### 简介
